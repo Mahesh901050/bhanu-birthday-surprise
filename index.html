@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#8d123f">
+  <title>For Bhanu 💗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="balloon-layer" id="balloonLayer" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <span>♡ A LITTLE SURPRISE FOR YOU ♡</span>
+    <button class="music-btn" id="musicBtn" aria-label="Toggle background music">♫ Music: off</button>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <p class="eyebrow">A little something made with love</p>
+      <div class="hero-heart">♡</div>
+      <h1>Happy Birthday,<br><em>Bhanu!</em></h1>
+      <p class="lead">Today is all about you. Keep smiling, keep shining, and never stop being wonderfully you. ✨</p>
+      <button class="primary-btn" id="startBtn">Open your surprise <span>♡</span></button>
+      <div class="scroll-note">SCROLL DOWN FOR YOUR SURPRISE ↓</div>
+    </section>
+
+    <section class="section tree-section" id="tree">
+      <p class="eyebrow">A friendship that keeps growing</p>
+      <h2>Our little tree of memories 🌸</h2>
+      <p class="section-intro">Every heart is a little reason I'm grateful to have you in my life.</p>
+      <div class="tree-wrap">
+        <svg class="heart-tree" viewBox="0 0 360 340" role="img" aria-label="A tree made of pink hearts">
+          <path class="trunk" d="M180 315 C174 260 190 223 180 178 C174 150 158 137 140 120 M181 220 C208 193 224 167 236 137 M178 185 C153 175 133 155 119 137 M184 253 C210 244 230 226 246 205"/>
+          <g id="treeHearts"></g>
+        </svg>
+      </div>
+      <p class="tiny-note">A strong friendship, like a tree, grows a little more every day.</p>
+    </section>
+
+    <section class="section cake-section" id="cake">
+      <p class="eyebrow">Make a wish</p>
+      <h2>A cake made just for you 🎂</h2>
+      <p class="section-intro">Close your eyes, make a beautiful wish, and tap the button.</p>
+      <div class="cake" aria-label="Animated birthday cake">
+        <div class="candles">
+          <span class="candle"><i></i></span><span class="candle"><i></i></span><span class="candle"><i></i></span>
+        </div>
+        <div class="icing"><b>♥</b><b>♥</b><b>♥</b><b>♥</b></div>
+        <div class="cake-top"></div><div class="cake-body"></div><div class="cake-bottom"></div>
+        <div class="plate"></div>
+      </div>
+      <button class="primary-btn" id="wishBtn">Blow out the candles ✨</button>
+      <p class="wish-message" id="wishMessage">May all your sweetest wishes come true, Bhanu!</p>
+    </section>
+
+    <section class="section balloons-section" id="balloons">
+      <p class="eyebrow">Pop the balloons</p>
+      <h2>Five little wishes for you 🎈</h2>
+      <p class="section-intro">Tap each balloon to reveal a wish.</p>
+      <div class="balloon-row" id="wishBalloons">
+        <button class="wish-balloon pink" data-wish="A year full of happiness and laughter!">♡</button>
+        <button class="wish-balloon peach" data-wish="May your biggest dreams come true!">✦</button>
+        <button class="wish-balloon lilac" data-wish="May you always feel loved and valued!">♡</button>
+        <button class="wish-balloon yellow" data-wish="May every new day bring you hope!">☀</button>
+        <button class="wish-balloon rose" data-wish="Keep shining exactly as you are!">✧</button>
+      </div>
+      <p class="balloon-message" id="balloonMessage">Your wishes are waiting…</p>
+    </section>
+
+    <section class="section reasons-section">
+      <p class="eyebrow">First things first</p>
+      <h2>Little things I appreciate about you 💗</h2>
+      <div class="reasons">
+        <article><span>01</span><p>Your smile makes ordinary moments brighter.</p></article>
+        <article><span>02</span><p>You have a kind heart and a lovely way of caring.</p></article>
+        <article><span>03</span><p>You make even simple conversations memorable.</p></article>
+        <article><span>04</span><p>You are always your own special kind of wonderful.</p></article>
+      </div>
+    </section>
+
+    <section class="section memories-section">
+      <p class="eyebrow">Little moments, big memories</p>
+      <h2>Our memory gallery 📸</h2>
+      <p class="section-intro">Add your favourite photos in the <strong>photos</strong> folder and update the filenames in index.html.</p>
+      <div class="gallery">
+        <figure><img src="photos/memory1.jpg" alt="Add your first memory photo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><figcaption class="photo-placeholder">♡<small>Memory 01</small></figcaption><figcaption>One of my favourite moments</figcaption></figure>
+        <figure><img src="photos/memory2.jpg" alt="Add your second memory photo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><figcaption class="photo-placeholder">✧<small>Memory 02</small></figcaption><figcaption>Always worth remembering</figcaption></figure>
+        <figure><img src="photos/memory3.jpg" alt="Add your third memory photo" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><figcaption class="photo-placeholder">♡<small>Memory 03</small></figcaption><figcaption>A moment that makes me smile</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="final section">
+      <div class="final-heart">♥</div>
+      <p class="eyebrow">One last thing…</p>
+      <h2>Happy Birthday, Bhanu!</h2>
+      <p class="final-note">Thank you for being you. I hope this year brings you endless smiles, beautiful surprises, good health, and everything your heart is wishing for. Our friendship is special to me. Keep shining! 💖</p>
+      <button class="primary-btn" id="surpriseBtn">Tap for one more surprise 💝</button>
+      <p class="surprise-text" id="surpriseText" hidden>You are one of a kind, Bhanu. Never forget how special you are! 🌷</p>
+      <p class="signature">Made with lots of love ♡</p>
+    </section>
+  </main>
+  <footer>For Bhanu, with love • Happy Birthday 💗</footer>
+  <footer>For Bhanu, with love • Happy Birthday 💗</footer>
+
+<audio id="birthdayMusic" loop>
+    <source src="music/birthday.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="birthdayMusic" loop>
+    <source src="music/birthday.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>

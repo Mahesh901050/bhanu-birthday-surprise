@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap');
+:root{--wine:#64102f;--pink:#f7a8c4;--rose:#e94d83;--cream:#fff4f7;--ink:#57152f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(160deg,#fff0f5,#ffe0eb 48%,#fff5f7);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}.topbar{position:absolute;top:0;left:0;width:100%;padding:17px 5%;display:flex;justify-content:space-between;align-items:center;color:#fff;z-index:5;font-size:.7rem;letter-spacing:2px}.music-btn{border:1px solid #ffffff80;background:#ffffff18;color:white;border-radius:30px;padding:9px 14px;font:inherit;letter-spacing:0;cursor:pointer}.section{min-height:85vh;padding:100px 7%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative}.hero{min-height:100svh;color:#fff;background:radial-gradient(circle at 50% 35%,#bd3769 0,#991744 38%,#5c0b31 100%);overflow:hidden}.hero:before,.hero:after{content:"✦　·　♡　·　✧　·　";position:absolute;color:#ffffff55;font-size:1.4rem;letter-spacing:16px;white-space:nowrap;animation:drift 18s linear infinite}.hero:before{top:25%;left:-10%}.hero:after{bottom:20%;right:-10%;animation-direction:reverse}.eyebrow{text-transform:uppercase;letter-spacing:3px;font-size:.7rem;font-weight:700;color:#c34a78}.hero .eyebrow{color:#ffd5e4}.hero-heart{font-size:4rem;color:#ffbad2;animation:pulse 1.7s infinite;text-shadow:0 0 35px #ff8dbb}h1,h2{font-family:'Playfair Display',serif;margin:12px 0}h1{font-size:clamp(3rem,10vw,6.8rem);line-height:1.02}h1 em{color:#ffb6d0}h2{font-size:clamp(2rem,6vw,3.3rem);color:#76173d}.lead,.section-intro,.final-note{max-width:600px;line-height:1.8;color:#795064}.hero .lead{color:#ffe4ed}.primary-btn{border:0;border-radius:50px;padding:14px 25px;background:linear-gradient(110deg,#ffbad2,#ffdfc7);color:#73153c;font-weight:700;box-shadow:0 9px 25px #74133d30;cursor:pointer;transition:.25s;margin-top:20px}.primary-btn:hover{transform:translateY(-3px);box-shadow:0 13px 30px #74133d40}.scroll-note{position:absolute;bottom:25px;font-size:.65rem;letter-spacing:2px;color:#ffd9e6}.tree-section{background:#fff8fa}.tree-wrap{width:min(100%,380px);margin:12px auto}.heart-tree{width:100%;overflow:visible}.trunk{fill:none;stroke:#75402f;stroke-width:10;stroke-linecap:round;stroke-linejoin:round}.tree-heart{transform-box:fill-box;transform-origin:center;animation:grow .8s both}.tiny-note{font-family:'Playfair Display',serif;font-style:italic;color:#a34d70}.cake-section{background:linear-gradient(#ffeaf1,#fff8fa)}.cake{width:260px;height:220px;position:relative;margin:35px 0 15px}.cake-body{position:absolute;bottom:30px;left:35px;width:190px;height:90px;background:linear-gradient(90deg,#8b3d36,#d88b69 20%,#9f493d 80%,#74332f);border-radius:12px 12px 28px 28px;box-shadow:inset 0 -13px #69312f}.cake-top{position:absolute;bottom:105px;left:35px;width:190px;height:35px;border-radius:50%;background:#fff0d8;border:5px solid #e7a17e;z-index:2}.icing{position:absolute;bottom:91px;left:38px;width:184px;height:35px;z-index:3;display:flex;justify-content:space-around;color:#ffb8ce;font-size:20px}.cake-bottom{position:absolute;bottom:24px;left:29px;width:202px;height:18px;border-radius:50%;background:#f1c7b6}.plate{position:absolute;bottom:8px;left:10px;width:240px;height:25px;border-radius:50%;background:#fff;border:4px solid #efc2d1;box-shadow:0 8px 12px #8d3d5730}.candles{position:absolute;z-index:4;top:18px;left:78px;display:flex;gap:27px}.candle{height:65px;width:12px;background:repeating-linear-gradient(135deg,#fff 0 5px,#f17ba1 5px 9px);border-radius:4px;position:relative}.candle i{position:absolute;top:-19px;left:0;width:12px;height:19px;background:#ffb52e;border-radius:50% 50% 45% 45%;filter:drop-shadow(0 0 8px #ff9d31);animation:flicker .5s infinite alternate}.cake.blown .candle i{display:none}.wish-message{min-height:28px;color:#a33a66;font-family:'Playfair Display',serif;font-style:italic}.balloons-section{background:#fff8fa}.balloon-row{display:flex;gap:clamp(8px,3vw,25px);justify-content:center;flex-wrap:wrap;margin:35px 0}.wish-balloon{position:relative;width:65px;height:83px;border:0;border-radius:50% 50% 46% 46%;color:#fff;font-size:1.5rem;box-shadow:inset -9px -8px 0 #0000000c,0 10px 18px #6d1a3a18;cursor:pointer;transition:.3s}.wish-balloon:after{content:"";position:absolute;bottom:-32px;left:50%;height:33px;border-left:1px solid #a8798b}.wish-balloon:hover{transform:translateY(-12px) rotate(5deg)}.wish-balloon.popped{opacity:.2;transform:scale(.3);pointer-events:none}.pink{background:#f17ca9}.peach{background:#efa18c}.lilac{background:#ad91cf}.yellow{background:#efc66d}.rose{background:#d95783}.balloon-message{min-height:30px;font-family:'Playfair Display',serif;color:#9d3864}.reasons-section{background:#fff0f5}.reasons{width:min(100%,650px);display:grid;gap:12px;margin-top:25px}.reasons article{display:flex;align-items:center;text-align:left;gap:20px;background:#ffffffc9;border:1px solid #f5c7d7;padding:15px 20px;border-radius:16px;box-shadow:0 6px 20px #9a34500c}.reasons article span{font-family:'Playfair Display',serif;color:#e36d98;font-size:1.5rem}.reasons article p{margin:0;line-height:1.6}.memories-section{background:#fff9fb}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;width:min(100%,850px);margin-top:30px}.gallery figure{margin:0;background:white;padding:10px 10px 16px;box-shadow:0 8px 25px #7b24431a;transform:rotate(-1deg)}.gallery figure:nth-child(2){transform:rotate(2deg)}.gallery img{width:100%;height:220px;object-fit:cover;border-radius:5px}.gallery figure>figcaption:last-child{font-family:'Playfair Display',serif;font-size:.9rem;margin-top:12px}.photo-placeholder{height:220px;background:linear-gradient(145deg,#ffd5e3,#fff0e6);display:none;place-content:center;color:#d65c8a;font-size:3rem;border-radius:5px}.photo-placeholder small{display:block;font:600 .7rem 'DM Sans';letter-spacing:2px}.final{min-height:90vh;background:radial-gradient(circle at 50% 35%,#b72d63,#700f3b 70%);color:#fff}.final h2{color:#fff}.final .eyebrow{color:#ffc9dc}.final-note{color:#ffe1eb}.final-heart{font-size:4rem;color:#ffb7d0;animation:pulse 1.7s infinite}.surprise-text{font-family:'Playfair Display',serif;font-size:1.35rem;color:#ffd2e1;max-width:500px;line-height:1.6}.signature{margin-top:50px;color:#ffc6d9;font-style:italic}footer{text-align:center;padding:22px;background:#4f0a2a;color:#fbd2df;font-size:.75rem;letter-spacing:1px}.stars{position:fixed;inset:0;pointer-events:none;z-index:0;background-image:radial-gradient(#fff9 1px,transparent 1px);background-size:42px 42px;opacity:.25}.balloon-layer{position:fixed;inset:0;pointer-events:none;z-index:4;overflow:hidden}.float-balloon{position:absolute;bottom:-130px;width:35px;height:45px;border-radius:50%;opacity:.45;animation:floatUp linear infinite}.float-balloon:after{content:"";position:absolute;left:50%;top:44px;height:55px;border-left:1px solid #b77b91}.section>*{position:relative;z-index:1}@keyframes pulse{50%{transform:scale(1.12)}}@keyframes flicker{to{transform:scale(.8) rotate(5deg);opacity:.75}}@keyframes drift{to{transform:translateX(20%)}}@keyframes floatUp{to{transform:translateY(-120vh) rotate(15deg)}}@keyframes grow{from{opacity:0;transform:scale(.1)}to{opacity:1;transform:scale(1)}}
+@media(max-width:650px){.topbar{padding:13px 4%;font-size:.56rem;letter-spacing:1px}.music-btn{padding:8px 10px;font-size:.7rem}.section{padding:85px 6%;min-height:78vh}.hero{min-height:100svh}.gallery{grid-template-columns:1fr;max-width:340px}.gallery img,.photo-placeholder{height:250px}.reasons article{padding:13px}.wish-balloon{width:53px;height:70px}.cake{transform:scale(.88);margin:20px 0}.tree-wrap{max-width:320px}}
+/* Beautiful birthday memory gallery */
+.gallery img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 5px solid white;
+    box-shadow: 0 8px 25px rgba(255, 105, 180, 0.25);
+    transition: transform 0.4s ease;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+.gallery figure {
+    overflow: hidden;
+    border-radius: 20px;
+}
+/* Photo enlargement effect */
+.photo-lightbox {
+    position: fixed;
+    inset: 0;
+    background: rgba(30, 0, 20, 0.9);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    padding: 20px;
+}
+
+.photo-lightbox.active {
+    display: flex;
+}
+
+.photo-lightbox img {
+    max-width: 90%;
+    max-height: 85vh;
+    object-fit: contain;
+    border: 5px solid white;
+    border-radius: 15px;
+    box-shadow: 0 0 30px pink;
+    cursor: pointer;
+}
+
+.gallery img {
+    cursor: zoom-in;
+}
+/* Birthday Music Button */
+.music-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 10000;
+    background: linear-gradient(45deg, #ff69b4, #ff1493);
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 30px;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 0 5px 20px pink;
+    transition: 0.3s;
+}
+
+.music-button:hover {
+    transform: scale(1.08);
+}
